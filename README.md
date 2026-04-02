@@ -1,5 +1,7 @@
 # Rewriting Project Claw Code
 
+> **Catatan Tambahan:** Repositori ini berisi kode dari repo `claw-code` (caw-code). Karena repositori aslinya telah dikunci sehingga tidak bisa dilakukan *clone* maupun *fork*, saya telah mengunduhnya secara langsung dan membuat repositori sendiri di sini.
+
 <p align="center">
   <strong>⭐ The fastest repo in history to surpass 50K stars, reaching the milestone in just 2 hours after publication ⭐</strong>
 </p>
